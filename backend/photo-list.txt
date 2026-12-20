@@ -1,0 +1,55 @@
+p001  Domestic RO Purifier 7L
+p002  Domestic RO+UV Purifier 8L
+p003  Domestic RO+UV+UF Purifier 10L
+p004  UV Wall Purifier
+p005  UF Gravity Purifier 18L
+p006  Alkaline RO Purifier 9L
+p007  Under-Sink RO Purifier
+p008  Copper RO Purifier 8L
+p009  Commercial RO Plant 25 LPH
+p010  Commercial RO Plant 50 LPH
+p011  Commercial RO Plant 100 LPH
+p012  Tabletop Dispenser Normal
+p013  Tabletop Dispenser Hot and Normal
+p014  Floor Dispenser Hot and Cold
+p015  Floor Dispenser 3 Tap
+p016  Bottom Loading Dispenser
+p017  Dispenser with Cooling Cabinet
+p018  Compact Hot and Cold Dispenser
+p019  Manual Bottle Pump Dispenser
+p020  USB Rechargeable Bottle Dispenser
+p021  Stainless Steel Water Cooler 40L
+p022  Stainless Steel Water Cooler 80L
+p023  RO Booster Pump 75 GPD
+p024  RO Booster Pump 100 GPD
+p025  RO Booster Pump 400 GPD
+p026  Self-Priming Monoblock Pump 0.5 HP
+p027  Self-Priming Monoblock Pump 1 HP
+p028  Centrifugal Pump 1 HP
+p029  Submersible Pump 1 HP
+p030  Openwell Submersible Pump 1.5 HP
+p031  Pressure Booster Pump
+p032  Raw Water Feed Pump
+p033  Shallow Well Jet Pump 1 HP
+p034  RO Membrane 75 GPD
+p035  RO Membrane 100 GPD
+p036  RO Membrane 400 GPD
+p037  Spun Sediment Filter 10 inch
+p038  Wound Sediment Filter 20 inch
+p039  Activated Carbon Block Filter
+p040  Granular Carbon Filter
+p041  Inline Sediment Filter Cartridge
+p042  Inline Post Carbon Cartridge
+p043  UF Membrane Cartridge
+p044  Alkaline Mineral Cartridge
+p045  UV Lamp 11W
+p046  UV Lamp 16W
+p047  SMPS Adapter 24V
+p048  Solenoid Valve 24V
+p049  Float Valve
+p050  Flow Restrictor 300 ml
+p051  RO Membrane Housing
+p052  Pre-Filter Housing 10 inch
+p053  RO Storage Tank 12L
+p054  Faucet Tap for Purifier
+p055  Quarter inch RO Tubing 10m

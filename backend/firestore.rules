@@ -1,0 +1,30 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{db}/documents {
+    function signedIn() { return request.auth != null; }
+    function me() { return get(/databases/$(db)/documents/users/$(request.auth.uid)).data; }
+    function admin() { return signedIn() && me().role == 'Admin'; }
+    function dealer() { return signedIn() && me().role == 'Dealer' && me().status == 'approved'; }
+    function own() { return signedIn() && resource.data.userId == request.auth.uid; }
+
+    match /users/{uid} {
+      allow read: if signedIn() && (request.auth.uid == uid || admin());
+      allow create: if signedIn() && request.auth.uid == uid &&
+        ((request.resource.data.role == 'Customer' && request.resource.data.status == 'approved') ||
+         (request.resource.data.role == 'Dealer' && request.resource.data.status == 'pending'));
+      allow update: if admin() || (signedIn() && request.auth.uid == uid &&
+        request.resource.data.diff(resource.data).affectedKeys().hasOnly(['name','phone','address','fcmToken']));
+    }
+    match /products/{id} { allow read: if signedIn(); allow write: if admin(); }
+    match /dealerPrices/{id} { allow read: if dealer() || admin(); allow write: if admin(); }
+    // Orders are created only by the trusted server, so prices cannot be faked
+    match /orders/{id} { allow read: if own() || admin(); allow update: if admin(); }
+    match /serviceRequests/{id} {
+      allow read: if own() || admin();
+      allow create: if signedIn() && request.resource.data.userId == request.auth.uid
+        && request.resource.data.status == 'Requested';
+      allow update: if admin();
+    }
+    match /notifications/{id} { allow read: if own(); allow write: if admin(); }
+  }
+}
