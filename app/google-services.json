@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "887246581140",
+    "project_id": "water-purifier-shop",
+    "storage_bucket": "water-purifier-shop.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:887246581140:android:eff4cec06cfbee22c67381",
+        "android_client_info": {
+          "package_name": "com.arbhuvi2oo4.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASlemWTzGjJ9gTeU-kaZw6_npHkBdtVSE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
