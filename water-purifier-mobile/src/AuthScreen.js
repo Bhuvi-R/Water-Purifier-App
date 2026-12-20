@@ -37,7 +37,7 @@ export default function AuthScreen() {
   const field = (key, label, extra) => (
     <>
       <Text style={{ fontSize: 14, fontWeight: '600', color: '#1f2937', marginTop: 8, marginBottom: 4 }}>{label}</Text>
-      <TextInput style={[s.input, { color: '#111' }]} placeholder={label} placeholderTextColor="#888"
+      <TextInput style={[s.input, { color: '#000000', backgroundColor: '#FFFFFF' }]} placeholder={label} placeholderTextColor="#888888"
         value={f[key]} autoCapitalize="none"
         onChangeText={v => setF(old => ({ ...old, [key]: v }))} {...extra} />
     </>
