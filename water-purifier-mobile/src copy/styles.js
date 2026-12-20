@@ -4,7 +4,7 @@ export const s = StyleSheet.create({
   screen: { flex: 1, padding: 12, backgroundColor: '#f2f7fd' },
   page: { padding: 20, gap: 12 },
   title: { fontSize: 22, fontWeight: '700', color: '#0b2f57' },
-  input: { backgroundColor: '#fff', borderWidth: 1, borderColor: '#c5d8ee', borderRadius: 8, padding: 12, marginBottom: 6 },
+  input: { backgroundColor: '#FFFFFF', borderWidth: 1, borderColor: '#c5d8ee', borderRadius: 8, padding: 12, marginBottom: 6, color: '#000000', },
   button: { backgroundColor: blue, borderRadius: 8, padding: 14, alignItems: 'center' },
   buttonText: { color: '#fff', fontWeight: '700' },
   link: { color: blue, textAlign: 'center', padding: 10 },
